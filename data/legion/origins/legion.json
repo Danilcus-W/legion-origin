@@ -1,0 +1,11 @@
+{
+	"powers": [
+		"legion:divide",
+		"legion:swap"
+	],
+	"icon": "minecraft:glass",
+	"order": 4,
+	"impact": 2,
+	"name": "Legion",
+	"description": "."
+}
